@@ -1,0 +1,8 @@
+Matriz = a un array de array (Vectores dentro de vectores).
+Array = ("Matriz");
+
+Array Unidimensional;
+Array Tridimensional;
+Array Cuatridimensional;
+
+ES IMPORTANTE PARA EL 2° EXAMEN.
